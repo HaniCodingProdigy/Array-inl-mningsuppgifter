@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "uppgift 6/1.0.0": {
+        "runtime": {
+          "uppgift 6.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "uppgift 6/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

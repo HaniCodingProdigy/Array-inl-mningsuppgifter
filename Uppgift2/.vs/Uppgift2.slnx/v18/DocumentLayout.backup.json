@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hamo09001\\Documents\\GitHub\\Array inl\u00E4mningsuppgifter\\Uppgift2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D003894D-FC10-471C-B436-3FD48142FB66}|Uppgift2\\Uppgift2.csproj|c:\\users\\hamo09001\\documents\\github\\array inl\u00E4mningsuppgifter\\uppgift2\\uppgift2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D003894D-FC10-471C-B436-3FD48142FB66}|Uppgift2\\Uppgift2.csproj|solutionrelative:uppgift2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hamo09001\\Documents\\GitHub\\Array inl\u00E4mningsuppgifter\\Uppgift2\\Uppgift2\\Program.cs",
+              "RelativeDocumentMoniker": "Uppgift2\\Program.cs",
+              "ToolTip": "C:\\Users\\hamo09001\\Documents\\GitHub\\Array inl\u00E4mningsuppgifter\\Uppgift2\\Uppgift2\\Program.cs*",
+              "RelativeToolTip": "Uppgift2\\Program.cs*",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T18:19:36.503Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

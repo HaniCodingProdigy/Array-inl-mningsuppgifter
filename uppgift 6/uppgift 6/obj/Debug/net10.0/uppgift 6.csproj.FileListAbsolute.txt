@@ -1,0 +1,16 @@
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\bin\Debug\net10.0\uppgift 6.exe
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\bin\Debug\net10.0\uppgift 6.deps.json
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\bin\Debug\net10.0\uppgift 6.runtimeconfig.json
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\bin\Debug\net10.0\uppgift 6.dll
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\bin\Debug\net10.0\uppgift 6.pdb
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\uppgift 6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\uppgift 6.AssemblyInfoInputs.cache
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\uppgift 6.AssemblyInfo.cs
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\uppgift 6.csproj.CoreCompileInputs.cache
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\uppgift 6.sourcelink.json
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\uppgift 6.dll
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\refint\uppgift 6.dll
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\uppgift 6.pdb
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\uppgift 6.genruntimeconfig.cache
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\ref\uppgift 6.dll
+C:\Users\hamo09001\Documents\GitHub\Array inlämningsuppgifter\uppgift 6\uppgift 6\obj\Debug\net10.0\uppgift 6.csproj.Up2Date
